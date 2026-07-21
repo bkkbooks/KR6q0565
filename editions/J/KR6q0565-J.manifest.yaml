@@ -19,14 +19,14 @@ metadata:
     short: J
 assets:
   parts:
-  - {seq: 0, filename: KR6q0565_000-J.yaml, hash: 'sha256:712b93b680cb4d5696cdfb2bfe2206ab428b635598c2cd729671b683f57ff30b'}
+  - {seq: 0, filename: KR6q0565_000-J.yaml, hash: 'sha256:00244fca94e621f093e324e865cdfe2e0ef2582f4efc3fd70acbfa8fd392e123'}
   - {seq: 1, filename: KR6q0565_001-J.yaml, hash: 'sha256:f884b1a82a4648383256c3111b0cf773f3a11490b64e29feb2a0ab8056499193'}
   - {seq: 2, filename: KR6q0565_002-J.yaml, hash: 'sha256:f5c71fedbf2ba140ea5d4edc9cf46ce9c2af8190aa5872959225db1769cad8ea'}
   - {seq: 3, filename: KR6q0565_003-J.yaml, hash: 'sha256:01fe705b4268e576d474eb7678580d9a129fae8089b4f48019f1565db11553f1'}
   - {seq: 4, filename: KR6q0565_004-J.yaml, hash: 'sha256:c2231640c43558ab865ead06406a6a6109fa8c152d54337d3064914acf7e67ed'}
   - {seq: 5, filename: KR6q0565_005-J.yaml, hash: 'sha256:20cc1e667c262991aa8aca68a6489d5f2932932222c3cc0cf62b8e4dcd26076c'}
   markers:
-  - {seq: 0, role: markers, filename: assets/KR6q0565_000-J.markers.yaml, hash: 'sha256:9a8028ba0a44fe10b1e8d00c8f78fe5b45b3fc96fe82bd7b8bd46f0904fef67b'}
+  - {seq: 0, role: markers, filename: assets/KR6q0565_000-J.markers.yaml, hash: 'sha256:852e0309d977fe6e460f150a6324f64ec24116902e6126476bf4b4d055068813'}
   - {seq: 1, role: markers, filename: assets/KR6q0565_001-J.markers.yaml, hash: 'sha256:5f1174e09ee175a446ebf89fde3563adc5286a2006d4708b1d2cb1d93579cb33'}
   - {seq: 2, role: markers, filename: assets/KR6q0565_002-J.markers.yaml, hash: 'sha256:1e7c0a89639803ce76a708d8062ccce5d638a6bf94ea34b89bd0f546fdac4b4c'}
   - {seq: 3, role: markers, filename: assets/KR6q0565_003-J.markers.yaml, hash: 'sha256:ff739a89a3007e04f9d2a727a50ff6573afd1c5eef65e1c1e522eef01af86591'}
@@ -37,7 +37,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0565_J_000-mulu-1
     span:
-    - front
+    - body
     - 0
     - 0
   label: 序
@@ -47,7 +47,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0565_J_000-mulu-2
     span:
-    - front
+    - body
     - 0
     - 0
   label: 法秀序
@@ -57,7 +57,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0565_J_000-mulu-3
     span:
-    - front
+    - body
     - 313
     - 313
   label: 殷弼夢序
@@ -67,7 +67,7 @@ table_of_contents:
     seq: 0
     marker_id: KR6q0565_J_000-mulu-4
     span:
-    - front
+    - body
     - 755
     - 755
   label: 目次
@@ -2173,4 +2173,4 @@ table_of_contents:
   label: 行由
   type: mulu
   level: 1
-hash: sha256:fdfe2b1797b96e977843210b500959a4c3f256e5cd866232171de5c3343e1f27
+hash: sha256:9bee882801188fedb52836f9e8dd47d0a828497b32480be7af4c1e38d24d6a66
